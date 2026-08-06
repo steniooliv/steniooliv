@@ -15,11 +15,17 @@ Building high-quality mobile experiences from Brazil 🇧🇷 to the world 🌍
 ## 🧑‍💻 About Me
 
 •⁠  ⁠📱 Flutter & Dart engineer with *5+ years of experience* building mobile applications
-•⁠  ⁠🏗️ Strong focus on *clean architecture, **scalable codebases, and **design systems*
+
+•⁠  ⁠🏗️ Strong focus on **clean architecture**, **scalable codebases**, and **design systems**
+
 •⁠  ⁠🧪 Test-driven mindset — my latest project reached *99% unit test coverage*
+
 •⁠  ⁠🌍 Based in Belo Horizonte, Brazil (*GMT-3*) — great timezone overlap with US East Coast & Europe
+
 •⁠  ⁠🔧 Background in infrastructure (Hyper-V, PowerShell) before going all-in on mobile
+
 •⁠  ⁠💬 Portuguese (native) · English (working proficiency)
+
 
 ---
 
@@ -40,13 +46,18 @@ Building high-quality mobile experiences from Brazil 🇧🇷 to the world 🌍
 ## 🚀 Featured Projects
 
 ### 🏢 [Be Talent — Monorepo + Design System](https://github.com/steniooliv/be_talent)
-	⁠Flutter monorepo showcasing a production-grade architecture
+_⁠Flutter monorepo showcasing a production-grade architecture_
 
 •⁠  ⁠📦 *Monorepo* using Dart Workspaces with a reusable ⁠ design_system ⁠ package (colors, typography, components — from Figma to code)
+
 •⁠  ⁠🏗️ *MVVM architecture* (Flutter team's recommended approach) with *Cubit* for state management
+
 •⁠  ⁠🍦 *Flavors* for ⁠ dev ⁠/⁠ prod ⁠ environments + Feature-First organization
+
 •⁠  ⁠🧪 *99% unit test coverage* with Mockito — success and failure scenarios
+
 •⁠  ⁠▶️ [Watch the demo](https://youtube.com/shorts/ymq2MQI2m4A)
+
 
 ---
 
